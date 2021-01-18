@@ -8,6 +8,8 @@ Code should compile as is by putting all files in the WX_LED_Sectional folder us
   - ESP8266WebServer
   - ESP8266WiFi
   - FastLED
+ Optional AutoConnect
+  - WiFiManager by tzapu
 
  Breakdown of files
    WX_LED_Sectional.ino   Main Arudino sketch with Setup and Loop
