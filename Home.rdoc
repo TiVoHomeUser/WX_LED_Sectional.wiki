@@ -1,15 +1,17 @@
+If you download the source as a .zip file extract the files into a folder with the name WX_LED_Sectional to use with the Arduino IDE
+
 Because of the limited Memory (RAM) and lack of a garbage collector I am avoiding using Strings and other Class / functions that cause memory fragmentation the WX download needs 30000 bytes of continuous memory to succeed so if it is not going to change put it in eeprom.
 
 The *.h files are not really 'c' style header files they started as .ino then a change, update and/or something I did to the Arduino IDE broke that. Renaming the files to something else like .txt the Arduino editor ignored them. The workaround was to use the .h extension and as a bonus the compiler now assembles them in order of the #include not alphabetically. 
 
 Code should compile as is by putting all files in the WX_LED_Sectional folder using the Arduino IDE with included Libraries: 
 
-  - ESP8266mDNS
+  - ESP8266mDNS (part of the esp8266 core for Arduino environment)
   - ESP8266WebServer
   - ESP8266WiFi
-  - FastLED
- Optional AutoConnect
-  - WiFiManager by tzapu
+  - FastLED by Daniel Garica 
+ Optional for autoConnect
+  - WiFiManager by tzapu,tablatronix
 
  Breakdown of files
    WX_LED_Sectional.ino   Main Arudino sketch with Setup and Loop
