@@ -9,9 +9,13 @@ Code should compile as is by putting all files in the WX_LED_Sectional folder us
   - ESP8266mDNS (part of the esp8266 core for Arduino environment)
   - ESP8266WebServer
   - ESP8266WiFi
-  - FastLED by Daniel Garica 
+  - FastLED by Daniel Garica
+ 
  Optional for autoConnect
   - WiFiManager by tzapu,tablatronix
+
+ Optional for TSL2561 light sensor 
+  - Adafruit TSL2561 by Adafruit
 
  Breakdown of files
    WX_LED_Sectional.ino   Main Arudino sketch with Setup and Loop
