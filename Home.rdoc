@@ -6,16 +6,19 @@ The *.h files are not really 'c' style header files they started as .ino then a 
 
 Code should compile as is by putting all files in the WX_LED_Sectional folder using the Arduino IDE with included Libraries: 
 
-  - ESP8266mDNS (part of the esp8266 core for Arduino environment)
-  - ESP8266WebServer
-  - ESP8266WiFi
-  - FastLED by Daniel Garica
+ Libraries needed are
+   ESP8266WiFi		(Board Manager. Type "ESP8266" in the text box to search and install the ESP8266 software for Arduino IDE.)
+   ESP8266mDNS 		(part of the esp8266 core for Arduino environment)
+   ESP8266WebServer 	(bundled with the version of Arduino IDE)
+   - FastLED by Daniel Garica
  
- Optional for autoConnect
-  - WiFiManager by tzapu,tablatronix
-
- Optional for TSL2561 light sensor 
-  - Adafruit TSL2561 by Adafruit
+ Optional:
+  to use autoconnect
+   - WiFiManager by tzapu,tablatronix
+     
+   for TSL2561 light sensor
+    - Adafruit TSL2561 by Adafruit
+  
 
  Breakdown of files
    WX_LED_Sectional.ino   Main Arudino sketch with Setup and Loop
